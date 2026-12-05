@@ -309,7 +309,7 @@ void StartDefaultTask(void *argument)
     temp = now_time;
     osDelay(500);
     now_time = osKernelGetTickCount();
-    period = ((now_time - temp) * 0.001) * 2;
+    period = ((now_time - temp) * 0.001) * 2; //翻转一次一共有多少ms * 1ms * 2 = 周期（s）
 
     sprintf((char*)data_count,"count:%lu ",period_count);
     send_text((char*)data_count);
